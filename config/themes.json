@@ -1,0 +1,10 @@
+{
+    ".py": "tango",
+    ".c": "monokai",
+    ".h": "monokai",
+    ".js": "friendly",
+    ".html": "default",
+    ".css": "default",
+    ".sh": "tango",
+    "default": "vs"
+}
