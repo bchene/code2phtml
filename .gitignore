@@ -1,4 +1,5 @@
 *.md
+!README.md
 export/
 venv/
 .DS_Store
